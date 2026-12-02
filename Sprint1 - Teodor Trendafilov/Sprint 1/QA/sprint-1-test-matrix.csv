@@ -1,7 +1,7 @@
 ID,Area,Scenario,Input,Expected Result,Status,Evidence
-QA-01,CRUD,Create product with valid values,"Unique SKU; positive price; stock zero",Product is saved and can be read back,Not run,
-QA-02,Validation,Reject invalid product,"Missing name; duplicate SKU; negative stock; zero price",Validation/database constraint rejects the input,Not run,
-QA-03,CRUD,Exercise CRUD on every required entity,"User; Role; Product; Category; Order; OrderItem; Review; PromoCode",Create read update delete work; missing ID is handled,Not run,
+QA-01,CRUD,Create product with valid values,"Unique SKU; positive price; stock zero",Product is saved and can be read back,Successful,
+QA-02,Validation,Reject invalid product,"Missing name; duplicate SKU; negative stock; zero price",Validation/database constraint rejects the input,Successful,
+QA-03,CRUD,Exercise CRUD on every required entity,"User; Role; Product; Category; Order; OrderItem; Review; PromoCode",Create read update delete work; missing ID is handled,Successful,
 QA-04,Discount,Apply percentage promo,"Subtotal 200; active 10% code",Discount is 20.00; total is 180.00,Not run,
 QA-05,Discount,Apply fixed promo above subtotal,"Subtotal 25; fixed code 40",Discount is capped at 25.00; total is zero,Not run,
 QA-06,Discount,Reject invalid promo,"Inactive; future; expired; below minimum; usage limit reached",Checkout returns validation error and makes no changes,Not run,
