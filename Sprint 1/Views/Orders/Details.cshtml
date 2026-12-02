@@ -1,0 +1,5 @@
+@model SprintOneStore.Models.Order
+@{ ViewData["Title"] = "Order details"; }
+<h1>Order details</h1><p>Order: <code>@Model.Id</code></p><p>Placed: @Model.CreatedAt.ToLocalTime().ToString("f")</p><p>Status: <strong>@Model.Status</strong></p>
+<table class="table"><thead><tr><th>Product</th><th>Quantity</th><th>Unit price at purchase</th><th>Line total</th></tr></thead><tbody>@foreach (var line in Model.Items) { <tr><td>@line.Product.Name</td><td>@line.Quantity</td><td>@line.UnitPriceAtPurchase.ToString("C")</td><td>@line.LineTotal.ToString("C")</td></tr> }</tbody></table>
+<p>Subtotal: @Model.Subtotal.ToString("C")</p><p>Discount: @Model.DiscountAmount.ToString("C")</p><p class="fs-5">Total: <strong>@Model.Total.ToString("C")</strong></p>

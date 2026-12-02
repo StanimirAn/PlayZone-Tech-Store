@@ -1,0 +1,11 @@
+@model SprintOneStore.Models.CheckoutViewModel
+@{ ViewData["Title"] = "Checkout"; var cart = SprintOneStore.Services.CartSession.Load(Context.Session); }
+<h1>Checkout</h1>
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+@if (TempData["CartNotice"] is string notice) { <div class="alert alert-info">@notice</div> }
+@if (cart.Items.Count == 0) { <p>Your cart is empty. <a asp-controller="Products" asp-action="Index">Browse products</a>.</p> }
+else {
+<ul class="list-group mb-3">@foreach (var line in cart.Items) { <li class="list-group-item d-flex justify-content-between"><span>@line.ProductName × @line.Quantity</span><strong>@line.LineTotal.ToString("C")</strong></li> }</ul>
+<p>Subtotal: <strong>@cart.Subtotal.ToString("C")</strong></p>
+<form asp-action="Checkout" method="post"><div class="mb-3"><label asp-for="PromoCode" class="form-label">Promo code (optional)</label><input asp-for="PromoCode" class="form-control"/><span asp-validation-for="PromoCode" class="text-danger"></span></div><p class="text-muted">The server rechecks stock and prices when you place the order. Payments are not collected in this Sprint 1 demo.</p><button class="btn btn-primary">Place order</button></form>
+}

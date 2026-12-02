@@ -1,0 +1,11 @@
+@model SprintOneStore.Models.Product
+@{ ViewData["Title"] = Model.Name; }
+<article>
+    <p class="text-muted">@Model.Category.Name</p><h1>@Model.Name</h1><p>@Model.Description</p>
+    <p><strong>SKU:</strong> @Model.Sku</p><p><strong>Price:</strong> @Model.UnitPrice.ToString("C")</p><p><strong>Stock:</strong> @Model.StockQuantity</p>
+    @if (TempData["CartError"] is string error) { <div class="alert alert-danger">@error</div> }
+    @if (Model.StockQuantity > 0) { <form asp-controller="Cart" asp-action="Add" method="post"><input type="hidden" name="productId" value="@Model.Id" /><label for="quantity" class="form-label">Quantity</label><input id="quantity" name="quantity" type="number" min="1" max="@Model.StockQuantity" value="1" class="form-control mb-2" /><button class="btn btn-primary">Add to cart</button></form> } else { <p class="text-danger">Out of stock</p> }
+    <h2 class="h4 mt-4">Reviews</h2>
+    @if (Model.Reviews.Count == 0) { <p>No reviews yet.</p> }
+    @foreach (var review in Model.Reviews.OrderByDescending(r => r.CreatedAt)) { <div class="border-bottom py-2"><strong>@review.Rating / 5</strong><span> — @(review.User.DisplayName ?? "Customer")</span><p>@review.Comment</p></div> }
+</article>

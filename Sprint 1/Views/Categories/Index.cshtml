@@ -1,0 +1,6 @@
+@model IReadOnlyList<SprintOneStore.Models.Category>
+@{ ViewData["Title"] = "Categories"; }
+<h1>Categories</h1>
+<div class="row row-cols-1 row-cols-md-3 g-3">
+@foreach (var category in Model) { <div class="col"><section class="card h-100"><div class="card-body"><h2 class="h5">@category.Name</h2><p>@category.Description</p><p>@category.Products.Count product(s)</p><a asp-controller="Products" asp-action="Index" asp-route-categoryId="@category.Id" class="btn btn-outline-primary">Browse products</a></div></section></div> }
+</div>
