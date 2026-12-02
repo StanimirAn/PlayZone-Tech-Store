@@ -1,0 +1,9 @@
+Step,Page,User action,Expected result,Validation / feedback
+1,Products,Open catalog; search or filter by category,Active products matching the search/filter are listed,No matching items shows an empty state
+2,Product details,Open a product,Details show category; current price; stock; reviews,Inactive or missing product returns not found
+3,Product details,Choose quantity and add to cart,Cart stores product ID and the selected quantity,Inactive product; quantity below one; or quantity above stock is rejected
+4,Cart,Change quantity; remove item; or clear cart,Subtotal and item count recalculate; cart state persists for the browser session,Invalid quantity is rejected; current product price and stock refresh on open
+5,Account,Register or sign in,Customer account is created through ASP.NET Core Identity; checkout returns to local page,Registration validates email and password; login uses lockout and optional remember-me
+6,Checkout,Enter optional promo code and place the order,Server recalculates current price and discount; order is created; stock is decremented; cart is cleared,Empty cart; invalid promo; invalid account; or insufficient stock shows validation feedback
+7,Order details,Open the completed order,Customer sees order number; status; totals; promo; and purchased items,Only the owning customer can see the order
+8,Order history,Open My orders,Customer sees their orders sorted newest first,Unauthenticated users are redirected to sign in

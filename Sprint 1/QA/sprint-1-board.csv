@@ -1,0 +1,10 @@
+Board,Column,Card,Owner,Reviewer,Priority,Acceptance / Evidence,Next Action
+PlayZone Store - Sprint 1,Done,Create sprint board,Кристиан Гюров,Теодор Трендафилов,Must,"Board export lists sprint work, owners, reviewers, priorities, and state.",Keep this CSV with the sprint files
+PlayZone Store - Sprint 1,Done,Data models and relationships,Кристиан Василев,Теодор Трендафилов,Must,"All eight required entities are in Models; relationships and database constraints are configured.",Review migration and schema on SQL Server
+PlayZone Store - Sprint 1,Done,EF repository CRUD,Кристиан Василев,Теодор Трендафилов,Must,"Generic repository covers all eight entities; automated CRUD coverage passes.",None
+PlayZone Store - Sprint 1,Done,Validation and promotions,Кристиан Василев,Теодор Трендафилов,Must,"Models, repository writes, and business services validate input; percent and fixed discounts pass automated cases.",None
+PlayZone Store - Sprint 1,Done,Cart and checkout workflow,Кристиан Василев,Станимир Андреев,Must,"Cart add/update/remove/clear, current-price refresh, promo application, stock decrement, and order snapshots pass tests.",Run a checkout against SQL Server LocalDB
+PlayZone Store - Sprint 1,Done,MVC UI flow,Станимир Андреев,Кристиан Гюров,Should,"Catalog, product details, cart, account, checkout, order history, and order status screens are wired.",Review the UI flow CSV
+PlayZone Store - Sprint 1,Done,Automated QA,Теодор Трендафилов,Кристиан Василев,Must,"19 automated .NET 10 tests pass; this .NET 9 copy still needs a run on the school SDK.",Keep automated evidence with the branch
+PlayZone Store - Sprint 1,Testing,Database migration and concurrent checkout,Теодор Трендафилов,Кристиан Василев,Must,"Requires SQL Server LocalDB; EF InMemory cannot validate actual SQL transactions or concurrency tokens.",Run locally with the Development launch profile
+PlayZone Store - Sprint 1,To Do,Sprint review and Classroom submission,Кристиан Гюров,Всички членове,Must,"Merged sprint work is reviewed and repository link is submitted.",Complete with the team
