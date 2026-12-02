@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StoreSprint1", "StoreSprint1.csproj", "{5F15828C-8087-48A1-B5CD-F4169C5C5E36}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sprint1.Tests", "..\Sprint 1.Tests\Sprint1.Tests.csproj", "{157055F3-C435-4563-B924-F88B3DC803EE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{5F15828C-8087-48A1-B5CD-F4169C5C5E36}.Release|x64.Build.0 = Release|Any CPU
 		{5F15828C-8087-48A1-B5CD-F4169C5C5E36}.Release|x86.ActiveCfg = Release|Any CPU
 		{5F15828C-8087-48A1-B5CD-F4169C5C5E36}.Release|x86.Build.0 = Release|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Debug|x64.Build.0 = Debug|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Debug|x86.Build.0 = Debug|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Release|x64.ActiveCfg = Release|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Release|x64.Build.0 = Release|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Release|x86.ActiveCfg = Release|Any CPU
+		{157055F3-C435-4563-B924-F88B3DC803EE}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
